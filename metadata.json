@@ -1,0 +1,6 @@
+{
+  "name": "Kotonoha",
+  "description": "Japanese-to-English translation studio with reading guides, nuance notes, and word-by-word breakdown.",
+  "requestFramePermissions": ["microphone", "display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

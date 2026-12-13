@@ -1,0 +1,96 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: 'DM Sans', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+    --kotonoha-surface-light: rgba(252, 251, 248, 0.97);
+    --kotonoha-surface-dark: rgba(24, 27, 33, 0.96);
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: #f6f4ef;
+    color: #1d1c19;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html.dark {
+    background-color: #111317;
+    color: #ebe9e2;
+  }
+
+  html.dark body {
+    letter-spacing: 0.005em;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Curated subtle studio wallpaper presets */
+.kotonoha-preset-washi {
+  background-image:
+    radial-gradient(circle at 18% 18%, rgba(79, 70, 229, 0.14), transparent 46%),
+    radial-gradient(circle at 82% 24%, rgba(217, 119, 6, 0.11), transparent 44%),
+    radial-gradient(circle at 52% 84%, rgba(16, 185, 129, 0.1), transparent 52%),
+    linear-gradient(135deg, #f3efe6 0%, #ebe6da 50%, #e4dfd3 100%);
+}
+
+html.dark .kotonoha-preset-washi {
+  background-image:
+    radial-gradient(circle at 18% 18%, rgba(99, 102, 241, 0.22), transparent 48%),
+    radial-gradient(circle at 82% 24%, rgba(245, 158, 11, 0.1), transparent 45%),
+    radial-gradient(circle at 52% 84%, rgba(20, 184, 166, 0.12), transparent 52%),
+    linear-gradient(135deg, #13161d 0%, #171b24 55%, #111318 100%);
+}
+
+.kotonoha-preset-twilight {
+  background-image:
+    radial-gradient(circle at 22% 15%, rgba(99, 102, 241, 0.24), transparent 50%),
+    radial-gradient(circle at 84% 78%, rgba(56, 189, 248, 0.15), transparent 50%),
+    linear-gradient(155deg, #e8eaf6 0%, #dfe3f2 48%, #d7dcf0 100%);
+}
+
+html.dark .kotonoha-preset-twilight {
+  background-image:
+    radial-gradient(circle at 22% 15%, rgba(99, 102, 241, 0.28), transparent 52%),
+    radial-gradient(circle at 84% 78%, rgba(56, 189, 248, 0.16), transparent 52%),
+    linear-gradient(155deg, #0d111a 0%, #141926 52%, #0f121a 100%);
+}
+
+.kotonoha-preset-matcha {
+  background-image:
+    radial-gradient(circle at 16% 22%, rgba(16, 185, 129, 0.14), transparent 46%),
+    radial-gradient(circle at 85% 75%, rgba(101, 163, 13, 0.13), transparent 46%),
+    linear-gradient(145deg, #eff3ec 0%, #e5ece0 52%, #dde6d8 100%);
+}
+
+html.dark .kotonoha-preset-matcha {
+  background-image:
+    radial-gradient(circle at 16% 22%, rgba(16, 185, 129, 0.18), transparent 48%),
+    radial-gradient(circle at 85% 75%, rgba(132, 204, 22, 0.11), transparent 48%),
+    linear-gradient(145deg, #101714 0%, #141d19 52%, #0e1411 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
